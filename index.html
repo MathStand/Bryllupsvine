@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bryllupsvine – Links (Eukalyptus m. vinglas)</title>
+  <meta name="description" content="Links til vinene serveret til vores bryllup.">
+  <style>
+    :root {
+      /* Eukalyptus-inspireret palette */
+      --bg: #f3f6f5;
+      --bg-accent: #e7f0ed;
+      --card: #ffffff;
+      --text: #22302c;
+      --muted: #6d7f79;
+      --accent: #5f9e8a;
+      --accent-press: #4a8573;
+      --ring: rgba(95, 158, 138, 0.28);
+      --shadow: 0 10px 20px rgba(0,0,0,0.06), 0 6px 6px rgba(0,0,0,0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background:
+        radial-gradient(1100px 700px at 80% -20%, var(--bg-accent) 0, transparent 60%),
+        radial-gradient(800px 500px at -10% 120%, #edf4f2 0, transparent 60%),
+        var(--bg);
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 4rem auto;
+      padding: 0 20px 60px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .title {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin: 0.2rem 0 0.6rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 1.5rem;
+    }
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(34,48,44,0.06);
+    }
+    .wine-title {
+      font-weight: 600;
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+    .wine-meta {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: transform .03s ease, box-shadow .2s ease, background .15s ease;
+      box-shadow: 0 6px 14px rgba(95,158,138,0.22);
+      outline: none;
+      word-break: break-word;
+    }
+    .btn:active {
+      transform: translateY(1px);
+      background: var(--accent-press);
+      box-shadow: 0 4px 10px rgba(95,158,138,0.22);
+    }
+    .btn:focus-visible {
+      box-shadow: 0 0 0 6px var(--ring);
+    }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .num {
+      display:inline-block;
+      min-width:1.9em;
+      height:1.9em;
+      line-height:1.9em;
+      text-align:center;
+      border-radius:999px;
+      background:#e4efeb;
+      color:#2a4a41;
+      font-weight:700;
+      margin-right:.5rem;
+      font-variant-numeric: tabular-nums;
+      border: 1px solid #d5e5df;
+    }
+    .icon {
+      font-size: 2.2rem;
+      filter: saturate(0.85);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="icon">🍷</div>
+      <h1 class="title">Bryllupsvine – links</h1>
+      <p class="subtitle">Her finder du links til vinene, vi serverede.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h3 class="wine-title"><span class="num">1</span>Hatt et Söner – Champagne Rosé</h3>
+        <p class="wine-meta">Forhandler: <strong>Kokkens Vinhus</strong></p>
+        <a class="btn" href="https://www.kokkensvinhus.dk/shop/cuvee-rose-nv-brut-hatt-et-soner/" target="_blank" rel="noopener">Køb/Se vinen</a>
+      </article>
+
+      <article class="card">
+        <h3 class="wine-title"><span class="num">2</span>Hatt et Söner – Champagne Blanc de Blancs</h3>
+        <p class="wine-meta">Forhandler: <strong>Kokkens Vinhus</strong></p>
+        <a class="btn" href="https://www.kokkensvinhus.dk/shop/hatt-et-soner-brut-quattuor-2019/" target="_blank" rel="noopener">Køb/Se vinen</a>
+      </article>
+
+      <article class="card">
+        <h3 class="wine-title"><span class="num">3</span>Casar de Burbia – Godello</h3>
+        <p class="wine-meta">Forhandler: <strong>Kokkens Vinhus</strong></p>
+        <a class="btn" href="https://www.kokkensvinhus.dk/shop/casar-de-burbia-bierzo-100-godello-%E2%94%80-bio-blanco/" target="_blank" rel="noopener">Køb/Se vinen</a>
+      </article>
+
+      <article class="card">
+        <h3 class="wine-title"><span class="num">4</span>Castrum Roche – Langhe Nebbiolo 2023</h3>
+        <p class="wine-meta">Forhandler: <strong>Volant Vin</strong></p>
+        <a class="btn" href="https://www.volant-vin.dk/products/langhe-nebbiolo-2023-castrum-roche" target="_blank" rel="noopener">Køb/Se vinen</a>
+      </article>
+
+      <article class="card">
+        <h3 class="wine-title"><span class="num">5</span>Oremus – Tokaji Aszú 5 Puttonyos 2016 (50 cl)</h3>
+        <p class="wine-meta">Forhandler: <strong>iDealWine</strong> (eller søg i DK-forhandlere)</p>
+        <a class="btn" href="https://www.idealwine.com/en/buy-a-wine/2404476-1-bottle-Tokaj-Aszu-5-Puttonyos-Oremus-by-Vega-Sicilia-50cl-2016-dessert-wine?devise=DKK&gQT=2" target="_blank" rel="noopener">Køb/Se vinen</a>
+      </article>
+    </section>
+
+    <footer>
+      <p>Tak fordi I fejrede dagen med os 💛</p>
+      <p style="font-size:.85rem;">Tip: Gem siden som app på din telefon via “Føj til hjemmeskærm”.</p>
+    </footer>
+  </div>
+</body>
+</html>
